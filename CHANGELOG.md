@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.2](https://github.com/parammehta/portfolio/compare/v1.21.1...v1.21.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* update resume PDF ([#134](https://github.com/parammehta/portfolio/issues/134)) ([c3f8af3](https://github.com/parammehta/portfolio/commit/c3f8af36fa5d15c681ff1214dda69c325adbd3c2))
+
 ## [1.21.1](https://github.com/parammehta/portfolio/compare/v1.21.0...v1.21.1) (2026-10-07)
 
 
